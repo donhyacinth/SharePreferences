@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\layout_activity_submissions.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\layout\\activity_submissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\layout_item_submission.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\layout\\item_submission.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\drawable_rounded_edittext2.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\drawable\\rounded_edittext2.xml"
+    },
+    {
+        "merged": "com.example.sqlite.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.sqlite.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\drawable\\card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\drawable_bg_app.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\drawable\\bg_app.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-debug-32:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.11.1\\com.example.sqlite.app-main-34:\\mipmap-xxhdpi\\ic_launcher.webp"
+    }
+]
